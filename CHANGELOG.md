@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Added a once-per-launch check for newer stable GitHub releases after the first world join.
+- Added one clickable local chat notice when an update is available.
+- Kept checks asynchronous, fail-closed, and free of gameplay or identity data.
+- Added strict release-response, version, and trusted-link validation.
+
 ## 1.0.1
 
 - Corrected standing eye height during every rendered camera frame.

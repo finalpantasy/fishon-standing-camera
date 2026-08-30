@@ -1,2 +1,2 @@
-f56212bb6375c9b81737567321f8fe1844326f497b9269539f504868695e94b0  fishon-standing-camera-1.0.1.jar
-2a20c4085acdc05d0359640762da60821249db7f60bc7235964724f0a5fa75b3  fishon-standing-camera-1.0.1-sources.jar
+966df0efd6e38601278d21cc720c6c9ae0cd3e674bc94d416f8518096cdea12f  fishon-standing-camera-1.1.0.jar
+9ad5df9f0f48dab54f83b4400a462cfeaed5564c311726e146902557d6773940  fishon-standing-camera-1.1.0-sources.jar

@@ -24,7 +24,7 @@ that occurs when correction is performed only during Minecraft's 20 Hz camera ti
 ## Installation
 
 1. Install Fabric Loader for Minecraft 1.21.11.
-2. Download `fishon-standing-camera-1.0.1.jar` from the latest GitHub release.
+2. Download `fishon-standing-camera-1.1.0.jar` from the latest GitHub release.
 3. Put the JAR in the selected Minecraft instance's `mods` folder.
 4. Remove older copies of FishOn Standing Camera so exactly one version remains.
 5. Restart Minecraft.
@@ -44,6 +44,15 @@ onlyWhileHoldingFishingRod=true
 - `onlyWhileHoldingFishingRod=true` is the recommended FishOnMC-safe default.
 - `onlyWhileHoldingFishingRod=false` keeps the first-person camera upright during all crouching.
 
+## Update notifications
+
+After the first world or server join in each Minecraft launch, the mod makes one anonymous HTTPS request
+to GitHub for the latest stable FishOn Standing Camera release. If a newer version exists, it shows one
+clickable local chat message linking to that release. Failures stay out of chat.
+
+The request contains no Minecraft username, server address, world details, gameplay data, machine
+identifier, or telemetry. The mod never downloads or installs an update automatically.
+
 ## FishOn visual suite
 
 The three projects work independently and are designed to complement one another:
@@ -60,6 +69,7 @@ The three projects work independently and are designed to complement one another
 - Does not cancel or remap Sneak input.
 - Does not alter player pose, movement speed, collision, or ledge protection.
 - Does not suppress or fabricate network packets.
+- Its only network access is the disclosed once-per-launch GitHub update check; it sends no telemetry.
 - Changes only the local first-person camera's interpolated eye height.
 - By default, activates only while crouching in first person with a fishing rod in either hand.
 - Third-person rendering and crouching without a fishing rod remain vanilla.
@@ -80,7 +90,7 @@ $env:JAVA_HOME = 'C:\Program Files (x86)\Minecraft Launcher\runtime\java-runtime
 .\gradlew.bat clean test build --no-daemon
 ```
 
-The remapped mod is written to `build/libs/fishon-standing-camera-1.0.1.jar`.
+The remapped mod is written to `build/libs/fishon-standing-camera-1.1.0.jar`.
 
 ## Development disclosure
 
