@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "fishon-standing-camera",
+  "version": "${version}",
+  "name": "FishOn Standing Camera",
+  "description": "Keeps the first-person camera upright while using Sneak for FishOn fishing tension.",
+  "authors": [
+    "finalpantasy"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.finalpantasy.fishonstandingcamera.FishOnStandingCameraClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "fishon-standing-camera.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
