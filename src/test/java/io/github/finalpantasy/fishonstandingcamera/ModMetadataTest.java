@@ -14,6 +14,7 @@ final class ModMetadataTest {
 
         assertTrue(metadata.contains("\"environment\": \"client\""));
         assertTrue(metadata.contains("\"minecraft\": \"~1.21.11\""));
+        assertTrue(metadata.contains("\"fabric-api\": \">=0.141.6+1.21.11\""));
         assertTrue(metadata.contains("fishon-standing-camera.client.mixins.json"));
     }
 

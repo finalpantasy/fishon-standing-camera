@@ -1,5 +1,6 @@
 package io.github.finalpantasy.fishonstandingcamera;
 
+import io.github.finalpantasy.fishonstandingcamera.update.GitHubUpdateChecker;
 import java.nio.file.Path;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
@@ -19,6 +20,12 @@ public final class FishOnStandingCameraClient implements ClientModInitializer {
                 "Loaded: enabled={}, onlyWhileHoldingFishingRod={}",
                 config.enabled(),
                 config.onlyWhileHoldingFishingRod());
+        GitHubUpdateChecker.register(
+                "fishon-standing-camera",
+                "FishOn Standing Camera",
+                "finalpantasy",
+                "fishon-standing-camera",
+                LOGGER);
     }
 
     public static StandingCameraConfig config() {
