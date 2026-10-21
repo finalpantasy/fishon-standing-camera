@@ -1,5 +1,7 @@
 # FishOn Standing Camera
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/finalpantasy)
+
 An unofficial client-only Fabric mod for Minecraft 1.21.11. It keeps the first-person camera at standing
 eye height while FishOnMC uses the vanilla Sneak action for fishing tension.
 
@@ -100,3 +102,7 @@ tools assisted with implementation, debugging, documentation, and validation.
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Support
+
+Free hobby project. If it helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/finalpantasy). Thank you!
